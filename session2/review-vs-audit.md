@@ -1,0 +1,3 @@
+Explain the difference between a code review (your pull request) and a formal configuration audit (FCA and PCA).
+
+A code review is when teammates check one proposed change before it is added to main, like the pull request we reviewed in Part 5. A configuration audit is a planned check before a release. FCA checks whether the product works according to its requirements, while PCA checks whether the final product matches its documentation.
